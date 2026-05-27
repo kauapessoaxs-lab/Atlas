@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+body{
+    background-color: rgb(0, 27, 48);
+}
+
+.nav-bar {
+    height: 70px;
+    width: 100%;
+    background-color: #00498d;
+}
+#logo {
+    margin-top: 0px;
+}
+
+.tipo {
+    height: 35px;
+    width: 180px;
+    border: 2px solid #ffffff;
+    background-color: #ffffff00;
+    border-radius: 20px;
+    margin-left: 600px; 
+    margin-top: -55px;
+    line-height: 35px ;
+    text-align: center;
+    color: #ffffff;
+    font-weight: 600;
+    transition: all 0.4s ease;
+} 
+
+.tipo:hover {
+    background-color: #6ed8ffc4;
+    border: 2px solid #ffffff00;
+    cursor: pointer;
+}
+
+.tipo2 {
+    height: 35px;
+    width: 180px;
+    border: 2px solid #ffffff;
+    background-color: #ffffff00;
+    border-radius: 20px;
+    margin-left: 800px; 
+    margin-top: -38.5px;
+    line-height: 35px ;
+    text-align: center;
+    color: #ffffff;
+    font-weight: 600;
+    transition: all 0.4s ease;
+}
+
+.tipo2:hover {
+    background-color: #6ed8ffc4;
+    border: 2px solid #ffffff00;
+    cursor: pointer;
+}
+
+.papai {
+    display: flex; 
+    justify-content: space-between; 
+  
+}
+
+.meu-bloco {
+     width: 300px; 
+    background-color: #28a5ff81; 
+    border: 2px solid rgba(51, 51, 51, 0); 
+    border-radius: 8px;
+    height: 100px;
+    width: 270px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    
+}
